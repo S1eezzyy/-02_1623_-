@@ -1,0 +1,14 @@
+C:\Users\231794\source\repos\РМ02_1623_Петров\РМ02_1623_Петров\bin\Debug\net8.0\РМ02_1623_Петров.exe
+C:\Users\231794\source\repos\РМ02_1623_Петров\РМ02_1623_Петров\bin\Debug\net8.0\РМ02_1623_Петров.deps.json
+C:\Users\231794\source\repos\РМ02_1623_Петров\РМ02_1623_Петров\bin\Debug\net8.0\РМ02_1623_Петров.runtimeconfig.json
+C:\Users\231794\source\repos\РМ02_1623_Петров\РМ02_1623_Петров\bin\Debug\net8.0\РМ02_1623_Петров.dll
+C:\Users\231794\source\repos\РМ02_1623_Петров\РМ02_1623_Петров\bin\Debug\net8.0\РМ02_1623_Петров.pdb
+C:\Users\231794\source\repos\РМ02_1623_Петров\РМ02_1623_Петров\obj\Debug\net8.0\РМ02_1623_Петров.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\231794\source\repos\РМ02_1623_Петров\РМ02_1623_Петров\obj\Debug\net8.0\РМ02_1623_Петров.AssemblyInfoInputs.cache
+C:\Users\231794\source\repos\РМ02_1623_Петров\РМ02_1623_Петров\obj\Debug\net8.0\РМ02_1623_Петров.AssemblyInfo.cs
+C:\Users\231794\source\repos\РМ02_1623_Петров\РМ02_1623_Петров\obj\Debug\net8.0\РМ02_1623_Петров.csproj.CoreCompileInputs.cache
+C:\Users\231794\source\repos\РМ02_1623_Петров\РМ02_1623_Петров\obj\Debug\net8.0\РМ02_1623_Петров.dll
+C:\Users\231794\source\repos\РМ02_1623_Петров\РМ02_1623_Петров\obj\Debug\net8.0\refint\РМ02_1623_Петров.dll
+C:\Users\231794\source\repos\РМ02_1623_Петров\РМ02_1623_Петров\obj\Debug\net8.0\РМ02_1623_Петров.pdb
+C:\Users\231794\source\repos\РМ02_1623_Петров\РМ02_1623_Петров\obj\Debug\net8.0\РМ02_1623_Петров.genruntimeconfig.cache
+C:\Users\231794\source\repos\РМ02_1623_Петров\РМ02_1623_Петров\obj\Debug\net8.0\ref\РМ02_1623_Петров.dll

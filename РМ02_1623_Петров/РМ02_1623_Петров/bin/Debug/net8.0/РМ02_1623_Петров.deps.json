@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "РМ02_1623_Петров/1.0.0": {
+        "runtime": {
+          "РМ02_1623_Петров.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "РМ02_1623_Петров/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
